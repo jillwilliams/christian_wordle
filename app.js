@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
-    const wordList = ["jesus","christ","cross","devil","faith","bible","death","risen","saint","angel","blood"];
+    const wordList = ["jesus","cross","devil","faith","bible","death","risen","saint","angel","blood","ghost","grace","egypt"];
     let word = "";
     let guessedWords = [[]];
     let availableSpace = 1;
